@@ -1,0 +1,8 @@
+evn/
+data/
+.csv/
+.env 
+target/
+dbt_packages/
+logs/
+.git

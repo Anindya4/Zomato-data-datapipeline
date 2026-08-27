@@ -1,0 +1,26 @@
+sources:
+  - name: raw
+    database: ZOMATO
+    schema: RAW
+
+    tables:
+      - name: FOOD
+        description: "This table contains the raw food data from Zomato."
+
+      - name: MENU
+        description: "This table contains the raw menu data from Zomato."
+
+      - name: ORDERS
+        description: "This table contains the raw order data from Zomato."
+
+      - name: ORDER_ITEMS
+        description: "This table contains the raw order item data from Zomato."
+
+      - name: RESTAURANTS
+        description: "This table contains the raw restaurant data from Zomato."
+
+      - name: REVIEWS
+        description: "This table contains the raw review data from Zomato."
+
+      - name: USERS
+        description: "This table contains the raw user data from Zomato."
