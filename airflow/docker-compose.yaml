@@ -12,7 +12,8 @@ x-airflow-common: &airflow-common
     AIRFLOW__CORE__AUTH_MANAGER: airflow.providers.fab.auth_manager.fab_auth_manager.FabAuthManager
     AIRFLOW__CORE__FERNET_KEY: ''
     # Airflow 3 signs inter-component (execution API) calls with this JWT secret:
-    AIRFLOW__API_AUTH__JWT_SECRET: 'change-me-please-a-random-secret'
+    AIRFLOW__API_AUTH__JWT_SECRET: ${AIRFLOW__API_AUTH__JWT_SECRET}
+    AIRFLOW__API__SECRET_KEY: ${AIRFLOW__API__SECRET_KEY}
     # CRITICAL in multi-container Airflow 3: tasks reach the Execution API by the api-server's
     # SERVICE NAME, not localhost. Without this, tasks die → "state mismatch ... failed".
     AIRFLOW__CORE__EXECUTION_API_SERVER_URL: 'http://apiserver:8080/execution/'
@@ -26,7 +27,7 @@ x-airflow-common: &airflow-common
   volumes:
     - ./dags:/opt/airflow/dags
     - ./logs:/opt/airflow/logs
-    - ../zomato:/opt/airflow/dbt/zomato      # your dbt project
+    - ../Zomato:/opt/airflow/dbt/Zomato      # your dbt project
     - ../ai:/opt/airflow/ai                       # the enrich_reviews.py script
   depends_on:
     postgres:
