@@ -520,6 +520,6 @@ dbt test --project-dir /opt/airflow/dbt/Zomato --profiles-dir /opt/airflow/dbt/Z
 ## 👤 Author & Maintainer
 
 * **Anindya Sundar Nandi**
-* Portfolio: [anindya-portfolio.vercel.app](https://github.com/Anindya4)
+* Portfolio: [anindyasnandi.vercel.app](https://anindyasnandi.vercel.app/)
 * GitHub: [@Anindya4](https://github.com/Anindya4)
 * LinkedIn: [Anindya Sundar Nandi](https://www.linkedin.com/in/anindyasnandi/)
